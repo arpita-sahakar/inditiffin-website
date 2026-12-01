@@ -1,20 +1,28 @@
 {
-  "menuDate": "November 30th",
+  "menuDate": "November 23rd",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Punjabi Rajma Masala",
-        "Methi Malai Paneer (Small Portion)",
-        "Dal Tadka",
-        "Rice",
+        "Palak Paneer",
+        "Toor Dal",
+        "Dhaba-Style Jeera Rice",
+        "Roti"
+      ]
+    },
+    {
+      "title": "Non-Veg",
+      "items": [
+        "Chicken Bhuna Masala",
+        "Toor Dal",
+        "Dhaba-Style Jeera Rice",
         "Roti"
       ]
     },
     {
       "title": "Add-ons",
       "items": [
-        "Dahi (Sprinkled with Salt and Black Pepper) - $1.00",
+        "Dahi (Sprinkled with Black Pepper and Rock Salt) - $1.00",
         "Chopped Onions with Lemon - $1.00",
         "Pickle - $1.00",
         "Roti - $0.75 per piece",
@@ -28,6 +36,10 @@
     {
       "title": "Veg Meal Box",
       "price": "$8.95"
+    },
+    {
+      "title": "Non-Veg Meal Box",
+      "price": "$9.95"
     },
     {
       "title": "Weekend Special (Friday)",
