@@ -1,21 +1,21 @@
 {
-  "menuDate": "December 2nd",
+  "menuDate": "December 3rd",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Veg Soya Keema",
-        "Split Green Moong Dal",
-        "Light Pulao",
+        "Paneer Pasanda",
+        "Dal Makhani",
+        "Rice",
         "Roti"
       ]
     },
     {
       "title": "Non-Veg",
       "items": [
-        "Mutton Keema",
-        "Split Green Moong Dal",
-        "Light Pulao",
+        "Kolhapuri Shrimp",
+        "Dal Makhani",
+        "Rice",
         "Roti"
       ]
     },
