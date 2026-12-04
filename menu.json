@@ -1,22 +1,22 @@
 {
-  "menuDate": "December 3rd",
+  "menuDate": "December 4th",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Paneer Pasanda",
-        "Dal Makhani",
+        "Choley Masala",
         "Rice",
-        "Roti"
+        "Sarson Da Saag",
+        "Ghee Roti"
       ]
     },
     {
       "title": "Non-Veg",
       "items": [
-        "Kolhapuri Shrimp",
-        "Dal Makhani",
+        "Egg Ghee Roast",
+        "Choley Masala",
         "Rice",
-        "Roti"
+        "Plain Roti"
       ]
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "title": "Non-Veg Meal Box",
-      "price": "$10.95"
+      "price": "$8.95"
     },
     {
       "title": "Weekend Special (Friday)",
