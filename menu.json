@@ -1,22 +1,22 @@
 {
-  "menuDate": "December 4th",
+  "menuDate": "December 7th",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Choley Masala",
+        "Kadhi Pakora",
+        "Aloo Beans Ki Sukhi Sabji",
         "Rice",
-        "Sarson Da Saag",
-        "Ghee Roti"
+        "Roti"
       ]
     },
     {
       "title": "Non-Veg",
       "items": [
-        "Egg Ghee Roast",
-        "Choley Masala",
+        "Rohu Fish Curry (Bone-In)",
+        "Kadhi Pakora (Small Portion)",
         "Rice",
-        "Plain Roti"
+        "Roti"
       ]
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "title": "Non-Veg Meal Box",
-      "price": "$8.95"
+      "price": "$9.95"
     },
     {
       "title": "Weekend Special (Friday)",
