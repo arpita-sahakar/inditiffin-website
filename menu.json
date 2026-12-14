@@ -1,22 +1,18 @@
 {
-  "menuDate": "December 11th",
+  "menuDate": "December 14th",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Malvani-Style Paneer Curry",
-        "Toor Dal",
-        "Rice",
-        "Roti"
+        "Veg Paneer Biryani",
+        "Raita"
       ]
     },
     {
       "title": "Non-Veg",
       "items": [
-        "Malvani Konkani-Style Chicken Curry",
-        "Toor Dal",
-        "Rice",
-        "Roti"
+        "Boneless Chicken Biryani",
+        "Raita"
       ]
     },
     {
@@ -25,8 +21,8 @@
         "Dahi - $1.00",
         "Chopped Onions with Lemon - $1.00",
         "Pickle - $1.00",
+        "White Rice - Free",
         "Roti - $0.75 per piece",
-        "Rice - $1.00",
         "Water Bottle - $1.00",
         "Coke - $1.00"
       ]
@@ -35,7 +31,7 @@
   "lunchBoxPrices": [
     {
       "title": "Veg Meal Box",
-      "price": "$8.95"
+      "price": "$9.95"
     },
     {
       "title": "Non-Veg Meal Box",
