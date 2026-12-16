@@ -1,17 +1,13 @@
 {
-  "menuDate": "December 14th",
+  "menuDate": "December 16th",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Veg Paneer Biryani",
-        "Raita"
-      ]
-    },
-    {
-      "title": "Non-Veg",
-      "items": [
-        "Boneless Chicken Biryani",
+        "Rajasthani Pyaaz Ki Sabji",
+        "Punjabi Dal Makhani",
+        "Rice",
+        "Roti",
         "Raita"
       ]
     },
@@ -31,11 +27,7 @@
   "lunchBoxPrices": [
     {
       "title": "Veg Meal Box",
-      "price": "$9.95"
-    },
-    {
-      "title": "Non-Veg Meal Box",
-      "price": "$9.95"
+      "price": "$8.95"
     },
     {
       "title": "Weekend Special (Friday)",
