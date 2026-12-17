@@ -1,14 +1,22 @@
 {
-  "menuDate": "December 16th",
+  "menuDate": "December 17th",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Rajasthani Pyaaz Ki Sabji",
-        "Punjabi Dal Makhani",
+        "Gobi Musallam",
+        "Mixed Dal",
         "Rice",
-        "Roti",
-        "Raita"
+        "Roti"
+      ]
+    },
+    {
+      "title": "Non-Veg",
+      "items": [
+        "Maharashtrian-Style Anda Curry",
+        "Mixed Dal",
+        "Rice",
+        "Roti"
       ]
     },
     {
@@ -27,6 +35,10 @@
   "lunchBoxPrices": [
     {
       "title": "Veg Meal Box",
+      "price": "$8.95"
+    },
+    {
+      "title": "Non-Veg Meal Box",
       "price": "$8.95"
     },
     {
