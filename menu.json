@@ -1,21 +1,21 @@
 {
-  "menuDate": "December 21st",
+  "menuDate": "December 22nd",
   "menuForTheDay": [
     {
       "title": "Veg",
       "items": [
-        "Achari Paneer",
-        "Toor Dal",
-        "Rice",
+        "Palak Paneer",
+        "Masoor Dal",
+        "Jeera Rice",
         "Roti"
       ]
     },
     {
       "title": "Non-Veg",
       "items": [
-        "Achari Chicken (Boneless)",
-        "Toor Dal",
-        "Rice",
+        "Chicken Kali Mirch",
+        "Masoor Dal",
+        "Jeera Rice",
         "Roti"
       ]
     },
